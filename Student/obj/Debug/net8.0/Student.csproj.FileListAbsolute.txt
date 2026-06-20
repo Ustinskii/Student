@@ -1,0 +1,14 @@
+D:\GitHub\Student\bin\Debug\net8.0\Student.exe
+D:\GitHub\Student\bin\Debug\net8.0\Student.deps.json
+D:\GitHub\Student\bin\Debug\net8.0\Student.runtimeconfig.json
+D:\GitHub\Student\bin\Debug\net8.0\Student.dll
+D:\GitHub\Student\bin\Debug\net8.0\Student.pdb
+D:\GitHub\Student\obj\Debug\net8.0\Student.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHub\Student\obj\Debug\net8.0\Student.AssemblyInfoInputs.cache
+D:\GitHub\Student\obj\Debug\net8.0\Student.AssemblyInfo.cs
+D:\GitHub\Student\obj\Debug\net8.0\Student.csproj.CoreCompileInputs.cache
+D:\GitHub\Student\obj\Debug\net8.0\Student.dll
+D:\GitHub\Student\obj\Debug\net8.0\refint\Student.dll
+D:\GitHub\Student\obj\Debug\net8.0\Student.pdb
+D:\GitHub\Student\obj\Debug\net8.0\Student.genruntimeconfig.cache
+D:\GitHub\Student\obj\Debug\net8.0\ref\Student.dll
